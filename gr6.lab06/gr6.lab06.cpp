@@ -79,12 +79,13 @@ int main()
 
     //zad 6
 
+    /*
     string tekst;
     cout << "wpisz tekst: " << endl;
     getline (cin, tekst);
     cout << endl;
     cout << "dlugosc tekstu " << tekst.length() << endl;
-
+    */
 
 }
 
